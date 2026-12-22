@@ -1,11 +1,12 @@
-CACHE MANIFEST 
 
-CACHE: 
-GoldHEN.svg
-style.css
-goldhen_2.4b19.2.bin
+CACHE MANIFEST
+
+CACHE:
 index.html
-505\exploit.js
+style.css
+GoldHEN.svg
+goldhen_2.4b19.2.bin
+505/exploit.js
 
-NETWORK: 
-* 
+NETWORK:
+*
