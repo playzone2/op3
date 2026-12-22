@@ -1,97 +1,239 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 html {
-    background-color: #080809;
-    color: #ffffff;
-    text-align: center;
-    overflow: hidden;
+    min-height: 100%;
+    background: #050b18;
 }
 
 body {
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background:
+        radial-gradient(ellipse at 50% 35%,
+            rgba(0, 110, 255, 0.22),
+            transparent 48%),
+        radial-gradient(ellipse at 50% 100%,
+            rgba(0, 65, 180, 0.18),
+            transparent 55%),
+        linear-gradient(145deg, #030814, #08162d 55%, #020611);
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.17;
+    background-image:
+        linear-gradient(rgba(0, 130, 255, 0.18) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 130, 255, 0.18) 1px, transparent 1px);
+    background-size: 42px 42px;
+}
+
+.site-header {
+    position: relative;
+    padding: 38px 15px 15px;
+}
+
+.brand {
+    font-size: 43px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: #ffffff;
+    text-shadow: 0 0 15px rgba(0, 130, 255, 0.8);
+}
+
+.brand-ar {
+    margin-top: 5px;
+    font-size: 23px;
+    font-weight: bold;
+    color: #159cff;
+    text-shadow: 0 0 12px rgba(0, 120, 255, 0.7);
+}
+
+.brand-subtitle {
+    margin-top: 12px;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #79bfff;
+}
+
+.host-main {
     position: relative;
     width: 100%;
-    height: 100vh;
-    min-height: 100%;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    background-color: #080809;
-    background-image:
-        linear-gradient(
-            90deg,
-            #080809 0%,
-            rgba(8, 8, 9, 0.85) 8%,
-            rgba(8, 8, 9, 0) 22%,
-            rgba(8, 8, 9, 0) 78%,
-            rgba(8, 8, 9, 0.85) 92%,
-            #080809 100%
-        ),
-        linear-gradient(
-            180deg,
-            rgba(155, 20, 45, 0.48) 0%,
-            rgba(130, 16, 37, 0.34) 3.4%,
-            rgba(95, 12, 28, 0.20) 6.8%,
-            rgba(58, 8, 17, 0.09) 10.1%,
-            rgba(26, 4, 10, 0.03) 12.8%,
-            rgba(8, 8, 9, 0) 15%
-        );
-    background-position: center top;
-    background-repeat: no-repeat;
-    transform: translateZ(0);
-    color: white;
-    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    padding: 25px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
 }
 
-h1 {
+.host-panel {
+    width: 100%;
+    max-width: 650px;
+    padding: 42px 20px;
+    border: 1px solid rgba(0, 145, 255, 0.42);
+    border-radius: 16px;
+
+    background:
+        linear-gradient(145deg,
+            rgba(13, 38, 75, 0.88),
+            rgba(3, 12, 29, 0.94));
+
+    box-shadow:
+        0 0 25px rgba(0, 105, 255, 0.16),
+        inset 0 0 25px rgba(0, 100, 255, 0.07);
+}
+
+.host-label {
+    font-size: 13px;
+    letter-spacing: 6px;
+    color: #69baff;
+}
+
+.host-title {
+    margin-top: 22px;
+    font-size: 57px;
+    font-weight: 900;
+    letter-spacing: 7px;
+    color: #ffffff;
+    text-shadow:
+        0 0 12px rgba(0, 145, 255, 0.8),
+        0 0 35px rgba(0, 100, 255, 0.4);
+}
+
+.host-version {
+    margin-top: 7px;
+    font-size: 14px;
+    letter-spacing: 6px;
+    color: #159cff;
+}
+
+.host-divider {
+    width: 75%;
+    height: 1px;
+    margin: 30px auto;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #087fff,
+        #65c7ff,
+        #087fff,
+        transparent
+    );
+}
+
+.host-message {
+    min-height: 55px;
+    font-size: 23px;
+    line-height: 1.5;
+    color: #ffffff;
+    text-shadow: 0 0 12px rgba(0, 120, 255, 0.5);
+}
+
+.host-loader {
+    width: 48px;
+    height: 48px;
+    margin: 28px auto 18px;
+    border: 3px solid rgba(0, 130, 255, 0.2);
+    border-top-color: #159cff;
+    border-right-color: #159cff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.host-description {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #80a9d4;
+}
+
+.site-footer {
     position: relative;
-    z-index: 1;
-    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-    font-weight: normal;
-    letter-spacing: 0;
-    font-size: 25px;
-    color: white;
+    padding: 22px 10px 28px;
 }
 
-a {
+.footer-brand {
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.footer-brand span {
+    margin-left: 8px;
+    color: #159cff;
+    letter-spacing: 1px;
+}
+
+.footer-credit {
+    margin-top: 16px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #7197c2;
+}
+
+.footer-names {
+    margin-top: 12px;
+    font-size: 12px;
+}
+
+.footer-names a,
+.footer-names span {
+    display: inline-block;
+    margin: 5px 9px;
+    color: #159cff;
     text-decoration: none;
 }
 
-hr {
-    width: 92%;
-    margin-left: auto;
-    margin-right: auto;
-    border: 0;
-    height: 1px;
-    background: linear-gradient(to right, transparent, #76202f, #b52b43, #76202f, transparent);
+.footer-names span {
+    color: #b5cce5;
 }
 
-#msgs::after {
-    content: "";
-    position: absolute;
-    top: 100%;
-    left: 50%;
-    width: 380px;
-    height: 380px;
-    margin-top: 37px;
-    margin-left: -190px;
-    z-index: -1;
-    pointer-events: none;
-    background:
-        url("GoldHEN.svg") center no-repeat,
-        radial-gradient(circle closest-side,
-            rgba(108, 23, 42, 1.000) 0%,
-            rgba(108, 23, 42, 0.968) 10%,
-            rgba(108, 23, 42, 0.876) 20%,
-            rgba(108, 23, 42, 0.739) 30%,
-            rgba(108, 23, 42, 0.578) 40%,
-            rgba(108, 23, 42, 0.414) 50%,
-            rgba(108, 23, 42, 0.265) 60%,
-            rgba(108, 23, 42, 0.146) 70%,
-            rgba(108, 23, 42, 0.062) 80%,
-            rgba(108, 23, 42, 0.015) 90%,
-            rgba(108, 23, 42, 0.000) 100%);
-}
+@media screen and (max-width: 600px) {
+    .brand {
+        font-size: 34px;
+        letter-spacing: 5px;
+    }
 
-@media (orientation: portrait) {
-    body {
-        background-size: 100% 100%, 100% 780px;
+    .brand-subtitle {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .host-panel {
+        padding: 35px 14px;
+    }
+
+    .host-title {
+        font-size: 43px;
+        letter-spacing: 4px;
+    }
+
+    .host-message {
+        font-size: 19px;
+    }
+
+    .host-label {
+        letter-spacing: 4px;
     }
 }
