@@ -1,13 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PLAYZONE | بلاي زون - GoldHEN Multi-FW</title>
-    <link rel="stylesheet" href="style.css">
+<title>PLAYZONE بـــلاي زون</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <script>
 var uaFull = navigator.userAgent;
 var match = uaFull.match(/PlayStation 4[ /]([\d.]+)/i);
@@ -21,7 +18,7 @@ function onScriptError() {
 
 if (!isPS4) {
     document.addEventListener("DOMContentLoaded", () => {
-        msgs.innerHTML = "Open this host using a supported PS4 browser.";
+        msgs.innerHTML = "Only for PS4 with Firmware 5.05 and 7.00 to 14.02";
     });
 } else {
     if (window.applicationCache.status == '0') {
@@ -59,45 +56,12 @@ if (!isPS4) {
     }
 }
 </script>
-
-<header class="site-header">
-    <div class="brand">PLAYZONE</div>
-    <div class="brand-ar">بلاي زون</div>
-    <div class="brand-subtitle">GOLDHEN MULTI-FIRMWARE HOST</div>
-</header>
-
-<main class="host-main">
-    <div class="host-panel">
-        <div class="host-label">PLAYSTATION 4</div>
-
-        <h1 class="host-title">GOLDHEN</h1>
-
-        <div class="host-version">MULTI-FW HOST</div>
-
-        <div class="host-divider"></div>
-
-        <h2 id="msgs" class="host-message">
-            Loading GoldHEN v2.4b19.2... Please Wait
-        </h2>
-
-        <div class="host-loader"></div>
-
-        <p class="host-description">
-            Initializing host environment
-        </p>
-    </div>
-</main>
-
-<footer class="site-footer">
-    <div class="footer-brand">PLAYZONE <span>بلاي زون</span></div>
-    <div class="footer-credit">Special Thanks to</div>
-    <div class="footer-names">
-        <a href="https://twitter.com/_AlAzif">@_AlAzif</a>
-        <span>ChendoChap</span>
-        <a href="https://x.com/Kameleonre_">@Kameleonre_</a>
-        <span>SiSTR0</span>
-    </div>
-</footer>
-
+<h1>PLAYZONE بـــلاي زون</h1>
+<hr>
+<br>
+<h1 id=msgs style="font-size: 30px;margin-top: 77px;margin-bottom: 455px;">Loading GoldHEN v2.4b19.3... Please Wait</h1>
+<h1 style="margin-top: 43px;">Special Thanks to:<a href="https://twitter.com/_AlAzif" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@_AlAzif</a>ChendoChap<a href="https://x.com/Kameleonre_" style="color: #f31414;margin-left: 10px;margin-right: 10px;">@Kameleonre_</a>SiSTR0 Abc ...</h1>
+<script>
+</script>
 </body>
 </html>
