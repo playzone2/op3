@@ -1,10 +1,10 @@
-CACHE MANIFEST
+CACHE MANIFEST 
 
 CACHE:
-index.html
-style.css
 GoldHEN.svg
+style.css
 goldhen_2.4b19.2.bin
+index.html
 wobkot\kernel.js
 wobkot\main.js
 wobkot\misc.js
