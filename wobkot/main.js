@@ -36,18 +36,18 @@ const logger = {
 
 function hostOk() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN v2.4b19.3 Loaded ...";
+  if (m) m.innerHTML = "بلاي زون - تم التفعيل بنجاح ، سيتم الخروج إلى قائمة الألعاب تلقائيا";
 }
 function hostFail() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
   if (m) {
-    m.innerHTML = "Failed to Load! Restart Your Console ...";
+    m.innerHTML = "فشل التفعيل ، قم بإعادة تشغيل الجهاز وحاول مرة أخرى - بلاي زون";
     m.style.color = "yellow";
   }
 }
 function hostAlready() {
   var m = document.getElementById("msgs") || document.getElementById("msg");
-  if (m) m.innerHTML = "GoldHEN is Already Loaded ...";
+  if (m) m.innerHTML = "تم التفعيل مسبقا ولاحاجة لإعادة التفعيل ، اضغط زر الهوم للخروج إلى قائمة الألعاب - بلاي زون";
 }
 
 window.onerror = function (message, source, line, column, error) {
